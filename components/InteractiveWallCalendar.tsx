@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Sun, Moon } from "lucide-react";
 
-const holidays = {
+const holidays: Record<string, string> = {
   "2026-01-26": "Republic Day",
   "2026-08-15": "Independence Day",
   "2026-10-02": "Gandhi Jayanti",
