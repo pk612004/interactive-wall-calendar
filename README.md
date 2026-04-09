@@ -198,7 +198,8 @@ Interested in frontend development, UI design, and building practical web applic
 
 ## Live Demo
 
-(Will be deployed on Vercel)
+ **Live Application:**  
+[Interactive Wall Calendar](https://interactive-wall-calendar-xurt.vercel.app/)
 
 ---
 
